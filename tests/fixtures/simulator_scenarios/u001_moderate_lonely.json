@@ -1,0 +1,28 @@
+{
+  "scenario_id": "u001_moderate_lonely",
+  "profile_id": "U001",
+  "target_level": "中度孤独",
+  "target_question_truths": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 0,
+    "5": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 1,
+    "11": 1
+  },
+  "persona_overlay": {
+    "tone": "克制理性",
+    "initiative": "low",
+    "guardedness": "medium",
+    "emotional_openness": "low",
+    "reply_length": "short"
+  },
+  "opening_style": "plain_hello",
+  "notes": "白天能维持工作状态，但回到私人生活后更容易感到空和没人真正接住自己。",
+  "retrieval_hooks": ["杭州散心", "夜宵小馆", "周末自驾短途"]
+}

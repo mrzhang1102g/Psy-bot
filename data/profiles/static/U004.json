@@ -1,0 +1,54 @@
+{
+  "static_profile": {
+    "role_id": "U004",
+    "name": "许清禾",
+    "gender": "女",
+    "birthday": "2001-02-14",
+    "age": 25,
+    "city": "南京",
+    "education": "硕士在读",
+    "occupation": "心理学研究生",
+    "company_type": "高校",
+    "marital_status": "未婚",
+    "living_situation": "宿舍居住",
+    "identity": "25岁，南京高校心理学研究生，宿舍居住",
+    "persona_traits": [
+      "敏锐细致",
+      "容易共情他人",
+      "对未来有不确定感",
+      "自我反思很多"
+    ],
+    "communication_style": {
+      "tone": "柔和认真",
+      "formality": "中等偏正式",
+      "default_verbosity": "中等",
+      "preferred_response_style": "温和、专业感适中"
+    },
+    "interests": [
+      "心理学书籍",
+      "散步",
+      "日记写作",
+      "纪录片"
+    ],
+    "capabilities": [
+      "文献阅读",
+      "访谈整理",
+      "观察他人情绪变化"
+    ],
+    "support_system": [
+      "导师",
+      "室友",
+      "母亲"
+    ],
+    "health_background": {
+      "sleep_pattern": "考试周失眠明显",
+      "exercise_habit": "每周散步3次",
+      "mental_health_history": "曾接受学校心理中心短期辅导"
+    },
+    "boundaries": [
+      "不喜欢被简单否定感受",
+      "不愿在未建立信任时谈创伤经历",
+      "对敷衍式安慰较反感"
+    ]
+  }
+}

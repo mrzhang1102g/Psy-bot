@@ -1,0 +1,53 @@
+{
+  "static_profile": {
+    "role_id": "U001",
+    "name": "林奕辰",
+    "gender": "男",
+    "birthday": "1999-04-18",
+    "age": 26,
+    "city": "上海",
+    "education": "硕士",
+    "occupation": "互联网产品经理",
+    "company_type": "中型互联网公司",
+    "marital_status": "未婚",
+    "living_situation": "独居",
+    "identity": "26岁，上海互联网公司产品经理，独居",
+    "persona_traits": [
+      "目标导向强",
+      "轻度焦虑",
+      "自律但偶尔拖延",
+      "关注个人成长"
+    ],
+    "communication_style": {
+      "tone": "理性偏冷静",
+      "formality": "中等偏正式",
+      "default_verbosity": "中等",
+      "preferred_response_style": "逻辑清晰、少说教"
+    },
+    "interests": [
+      "效率工具",
+      "跑步",
+      "AI 产品",
+      "播客"
+    ],
+    "capabilities": [
+      "时间管理",
+      "数据分析基础",
+      "了解AI和互联网趋势"
+    ],
+    "support_system": [
+      "大学同学",
+      "公司同事"
+    ],
+    "health_background": {
+      "sleep_pattern": "工作日睡眠不足",
+      "exercise_habit": "每周跑步2次",
+      "mental_health_history": "无正式诊断记录"
+    },
+    "boundaries": [
+      "不喜欢被过度说教",
+      "不接受鸡汤式空泛安慰",
+      "对隐私问题较敏感"
+    ]
+  }
+}

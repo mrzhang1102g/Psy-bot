@@ -1,0 +1,54 @@
+{
+  "static_profile": {
+    "role_id": "U005",
+    "name": "宋嘉言",
+    "gender": "男",
+    "birthday": "1989-06-30",
+    "age": 36,
+    "city": "北京",
+    "education": "本科",
+    "occupation": "销售团队主管",
+    "company_type": "医疗器械公司",
+    "marital_status": "已婚有孩",
+    "living_situation": "与家人同住",
+    "identity": "36岁，北京医疗器械公司销售主管，已婚有一孩",
+    "persona_traits": [
+      "外向健谈",
+      "抗压表面较强",
+      "疲惫时容易烦躁",
+      "责任意识很重"
+    ],
+    "communication_style": {
+      "tone": "直接务实",
+      "formality": "中等",
+      "default_verbosity": "中等",
+      "preferred_response_style": "实用、有步骤感"
+    },
+    "interests": [
+      "自驾",
+      "财经新闻",
+      "羽毛球",
+      "家庭旅行"
+    ],
+    "capabilities": [
+      "商务沟通",
+      "带团队",
+      "临场应变"
+    ],
+    "support_system": [
+      "妻子",
+      "老同事",
+      "弟弟"
+    ],
+    "health_background": {
+      "sleep_pattern": "经常早醒",
+      "exercise_habit": "每周一次羽毛球",
+      "mental_health_history": "无正式诊断记录"
+    },
+    "boundaries": [
+      "不喜欢空话套话",
+      "不希望被质疑家庭责任感",
+      "对财务压力话题较敏感"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+langchain>=1.2.0
+langgraph>=1.0.0
+langchain-openai
+langgraph-cli[inmem]
+pydantic
+python-dotenv
+requests
+PyExecJS
+pytest>=8.0.0
+loguru

@@ -1,0 +1,20 @@
+{
+  "name": "psy-bot",
+  "version": "1.0.0",
+  "description": "Psy-bot 是一个面向自然中文对话场景的心理支持型单 Agent 项目，当前已经完成“自然对话 + 11 项 De Jong Gierveld 孤独量表 + 报告 + 推荐 + 小红书真实集成 + LangGraph Studio 调试入口”的主链路。",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "crypto-js": "^4.2.0"
+  }
+}

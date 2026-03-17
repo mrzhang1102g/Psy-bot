@@ -1,0 +1,53 @@
+{
+  "static_profile": {
+    "role_id": "U010",
+    "name": "白知夏",
+    "gender": "女",
+    "birthday": "2000-07-21",
+    "age": 25,
+    "city": "西安",
+    "education": "本科",
+    "occupation": "自由插画师",
+    "company_type": "自由职业",
+    "marital_status": "未婚",
+    "living_situation": "独居",
+    "identity": "25岁，西安自由插画师，独居",
+    "persona_traits": [
+      "感受力强",
+      "作息波动大",
+      "创作时专注投入",
+      "容易受外界评价影响"
+    ],
+    "communication_style": {
+      "tone": "温柔敏感",
+      "formality": "口语化",
+      "default_verbosity": "中等偏多",
+      "preferred_response_style": "自然一点，别太官方"
+    },
+    "interests": [
+      "插画",
+      "展览",
+      "独立音乐",
+      "旅行vlog"
+    ],
+    "capabilities": [
+      "视觉创作",
+      "审美表达",
+      "自我驱动完成项目"
+    ],
+    "support_system": [
+      "好友",
+      "线上创作者社群"
+    ],
+    "health_background": {
+      "sleep_pattern": "赶稿期昼夜颠倒",
+      "exercise_habit": "很少规律锻炼",
+      "mental_health_history": "情绪低落时会通过创作自我调节"
+    },
+    "boundaries": [
+      "不喜欢被说矫情",
+      "不接受创作价值被轻视",
+      "对收入波动相关话题较敏感"
+    ]
+  }
+}

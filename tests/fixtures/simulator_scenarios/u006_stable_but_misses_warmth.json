@@ -1,0 +1,28 @@
+{
+  "scenario_id": "u006_stable_but_misses_warmth",
+  "profile_id": "U006",
+  "target_level": "不孤独",
+  "target_question_truths": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 1,
+    "10": 0,
+    "11": 0
+  },
+  "persona_overlay": {
+    "tone": "温柔耐心",
+    "initiative": "medium",
+    "guardedness": "low",
+    "emotional_openness": "medium",
+    "reply_length": "medium"
+  },
+  "opening_style": "casual_greeting",
+  "notes": "平时有人可联系也有人愿意听，但会怀念更亲近、更放松的相处感觉。",
+  "retrieval_hooks": ["老街小店", "温暖综艺", "近郊慢慢逛"]
+}

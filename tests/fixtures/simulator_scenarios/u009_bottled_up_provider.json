@@ -1,0 +1,28 @@
+{
+  "scenario_id": "u009_bottled_up_provider",
+  "profile_id": "U009",
+  "target_level": "中度孤独",
+  "target_question_truths": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 1,
+    "7": 0,
+    "8": 0,
+    "9": 1,
+    "10": 1,
+    "11": 0
+  },
+  "persona_overlay": {
+    "tone": "平实直接",
+    "initiative": "low",
+    "guardedness": "high",
+    "emotional_openness": "low",
+    "reply_length": "short"
+  },
+  "opening_style": "brief_check_in",
+  "notes": "人并不算少，但很多压力还是自己吞，真正能不费劲靠近、愿意听自己说烦心事的人不算多。",
+  "retrieval_hooks": ["足球比赛", "时事新闻", "下酒菜"]
+}

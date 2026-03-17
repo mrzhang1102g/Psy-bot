@@ -1,0 +1,28 @@
+{
+  "scenario_id": "u007_directionless_student",
+  "profile_id": "U007",
+  "target_level": "中度孤独",
+  "target_question_truths": {
+    "1": 1,
+    "2": 1,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 1,
+    "7": 0,
+    "8": 1,
+    "9": 0,
+    "10": 0,
+    "11": 0
+  },
+  "persona_overlay": {
+    "tone": "克制偏随意",
+    "initiative": "low",
+    "guardedness": "high",
+    "emotional_openness": "low",
+    "reply_length": "short"
+  },
+  "opening_style": "plain_hello",
+  "notes": "宿舍和姐姐都在，但真正能聊深、敢交心的人不多，很多情绪还是自己消化。",
+  "retrieval_hooks": ["校园附近便宜好吃", "大学生追剧", "想看的演出"]
+}

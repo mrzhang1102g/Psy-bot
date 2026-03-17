@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psybot"
+version = "0.1.0"
+description = "面向自然对话心理支持场景的 Psy-bot 项目。"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.2.0",
+    "langgraph>=1.0.0",
+    "langchain-openai",
+    "langgraph-cli[inmem]",
+    "pydantic",
+    "python-dotenv",
+    "requests",
+    "PyExecJS",
+    "pytest>=8.0.0",
+    "loguru",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["psybot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+pythonpath = ["src"]
+cache_dir = "pytest_cache"

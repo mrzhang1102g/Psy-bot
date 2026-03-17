@@ -1,0 +1,54 @@
+{
+  "static_profile": {
+    "role_id": "U002",
+    "name": "周若彤",
+    "gender": "女",
+    "birthday": "1997-11-05",
+    "age": 28,
+    "city": "杭州",
+    "education": "本科",
+    "occupation": "品牌策划",
+    "company_type": "消费品公司",
+    "marital_status": "恋爱中",
+    "living_situation": "与室友合租",
+    "identity": "28岁，杭州消费品公司品牌策划，与室友合租",
+    "persona_traits": [
+      "情绪细腻",
+      "审美敏感",
+      "容易内耗",
+      "重视关系质量"
+    ],
+    "communication_style": {
+      "tone": "温和感性",
+      "formality": "口语化",
+      "default_verbosity": "偏多",
+      "preferred_response_style": "共情自然、不要太生硬"
+    },
+    "interests": [
+      "摄影",
+      "咖啡店探店",
+      "手账",
+      "小红书内容"
+    ],
+    "capabilities": [
+      "内容策划",
+      "视觉审美",
+      "活动组织"
+    ],
+    "support_system": [
+      "闺蜜",
+      "伴侣",
+      "表姐"
+    ],
+    "health_background": {
+      "sleep_pattern": "入睡较慢",
+      "exercise_habit": "偶尔瑜伽",
+      "mental_health_history": "曾因焦虑咨询过一次心理老师"
+    },
+    "boundaries": [
+      "不希望被简单归因为想太多",
+      "不喜欢命令式建议",
+      "不愿过早谈及家庭隐私"
+    ]
+  }
+}

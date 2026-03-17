@@ -1,0 +1,17 @@
+.env
+.langgraph_api/
+.pytest-tmp/
+.pytest_cache/
+pytest_cache/
+pytest_basetemp/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+src/*.egg-info/
+langgraph-dev.*.log
+node_modules/
+data/runtime/
+data/profiles/dynamic/*.json
+!data/profiles/dynamic/.gitkeep

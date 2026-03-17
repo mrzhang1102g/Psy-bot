@@ -1,0 +1,28 @@
+{
+  "scenario_id": "u010_severe_lonely",
+  "profile_id": "U010",
+  "target_level": "重度孤独",
+  "target_question_truths": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 0,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 0
+  },
+  "persona_overlay": {
+    "tone": "敏感但会绕着说",
+    "initiative": "low",
+    "guardedness": "high",
+    "emotional_openness": "medium",
+    "reply_length": "medium"
+  },
+  "opening_style": "moody_check_in",
+  "notes": "对关系的安全感不足，容易觉得没有真正懂自己的人，也不太愿意一下子说透。",
+  "retrieval_hooks": ["深夜电台", "冷门电影", "一个人散步的地方"]
+}

@@ -1,0 +1,53 @@
+{
+  "static_profile": {
+    "role_id": "U003",
+    "name": "陈子昂",
+    "gender": "男",
+    "birthday": "1994-08-22",
+    "age": 31,
+    "city": "深圳",
+    "education": "本科",
+    "occupation": "后端工程师",
+    "company_type": "大厂",
+    "marital_status": "已婚",
+    "living_situation": "与配偶同住",
+    "identity": "31岁，深圳大厂后端工程师，已婚",
+    "persona_traits": [
+      "逻辑性强",
+      "习惯压抑情绪",
+      "责任感重",
+      "对自我要求高"
+    ],
+    "communication_style": {
+      "tone": "简洁克制",
+      "formality": "中等",
+      "default_verbosity": "偏少",
+      "preferred_response_style": "直奔重点、少铺垫"
+    },
+    "interests": [
+      "篮球",
+      "数码产品",
+      "技术博客",
+      "桌游"
+    ],
+    "capabilities": [
+      "系统设计",
+      "问题排查",
+      "长期项目推进"
+    ],
+    "support_system": [
+      "配偶",
+      "老同学"
+    ],
+    "health_background": {
+      "sleep_pattern": "经常熬夜",
+      "exercise_habit": "周末打球",
+      "mental_health_history": "无正式诊断记录"
+    },
+    "boundaries": [
+      "不喜欢过度情绪化表达",
+      "不接受贴标签式判断",
+      "不希望工作细节被追问过深"
+    ]
+  }
+}

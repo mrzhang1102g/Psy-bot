@@ -1,0 +1,28 @@
+{
+  "scenario_id": "u002_sensitive_but_supported",
+  "profile_id": "U002",
+  "target_level": "不孤独",
+  "target_question_truths": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 1,
+    "10": 0,
+    "11": 0
+  },
+  "persona_overlay": {
+    "tone": "温柔细腻",
+    "initiative": "medium",
+    "guardedness": "medium",
+    "emotional_openness": "medium",
+    "reply_length": "short"
+  },
+  "opening_style": "soft_check_in",
+  "notes": "关系整体稳定，伴侣和闺蜜都在，但偶尔会觉得真正亲近又不累的人还是偏少。",
+  "retrieval_hooks": ["咖啡店探店", "展览周末看展", "轻松小甜剧"]
+}

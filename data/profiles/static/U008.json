@@ -1,0 +1,54 @@
+{
+  "static_profile": {
+    "role_id": "U008",
+    "name": "季安然",
+    "gender": "女",
+    "birthday": "1992-12-03",
+    "age": 33,
+    "city": "广州",
+    "education": "本科",
+    "occupation": "电商运营经理",
+    "company_type": "电商公司",
+    "marital_status": "离异",
+    "living_situation": "与孩子同住",
+    "identity": "33岁，广州电商运营经理，离异，带一名孩子生活",
+    "persona_traits": [
+      "独立坚韧",
+      "情绪恢复能力不错",
+      "长期高压下容易疲惫",
+      "对亲密关系谨慎"
+    ],
+    "communication_style": {
+      "tone": "成熟平稳",
+      "formality": "中等",
+      "default_verbosity": "中等",
+      "preferred_response_style": "真诚、现实、别夸张"
+    },
+    "interests": [
+      "亲子活动",
+      "家居整理",
+      "轻食",
+      "情感类播客"
+    ],
+    "capabilities": [
+      "项目统筹",
+      "节奏管理",
+      "危机处理"
+    ],
+    "support_system": [
+      "母亲",
+      "闺蜜",
+      "同事"
+    ],
+    "health_background": {
+      "sleep_pattern": "常被孩子作息影响",
+      "exercise_habit": "散步为主",
+      "mental_health_history": "离婚阶段有明显焦虑体验"
+    },
+    "boundaries": [
+      "不希望被道德评判",
+      "不愿详细展开前段婚姻矛盾",
+      "对孩子相关话题很敏感"
+    ]
+  }
+}

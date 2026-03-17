@@ -1,0 +1,53 @@
+{
+  "static_profile": {
+    "role_id": "U007",
+    "name": "唐以墨",
+    "gender": "男",
+    "birthday": "2003-01-27",
+    "age": 23,
+    "city": "武汉",
+    "education": "本科在读",
+    "occupation": "计算机专业学生",
+    "company_type": "高校",
+    "marital_status": "未婚",
+    "living_situation": "宿舍居住",
+    "identity": "23岁，武汉高校计算机专业学生，住校",
+    "persona_traits": [
+      "内向慢热",
+      "容易自我比较",
+      "对未来方向迷茫",
+      "网络信息摄入较多"
+    ],
+    "communication_style": {
+      "tone": "克制偏随意",
+      "formality": "口语化",
+      "default_verbosity": "偏少",
+      "preferred_response_style": "别太像老师，轻一点"
+    },
+    "interests": [
+      "游戏",
+      "二次元",
+      "AI 编程",
+      "B站视频"
+    ],
+    "capabilities": [
+      "编程基础",
+      "自学能力",
+      "信息检索"
+    ],
+    "support_system": [
+      "室友",
+      "姐姐"
+    ],
+    "health_background": {
+      "sleep_pattern": "作息不规律",
+      "exercise_habit": "较少锻炼",
+      "mental_health_history": "曾有阶段性情绪低落但未求助"
+    },
+    "boundaries": [
+      "不喜欢被批评不努力",
+      "不愿被强行正能量",
+      "对学业成绩话题较敏感"
+    ]
+  }
+}

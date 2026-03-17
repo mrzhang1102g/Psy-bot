@@ -1,0 +1,28 @@
+{
+  "scenario_id": "u004_reflective_but_not_empty",
+  "profile_id": "U004",
+  "target_level": "中度孤独",
+  "target_question_truths": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0
+  },
+  "persona_overlay": {
+    "tone": "柔和认真",
+    "initiative": "low",
+    "guardedness": "medium",
+    "emotional_openness": "medium",
+    "reply_length": "medium"
+  },
+  "opening_style": "gentle_greeting",
+  "notes": "对未来和关系会多想，偶尔会觉得心里发空、想被陪着，但现实里并不缺可以联系的人。",
+  "retrieval_hooks": ["治愈系电影", "夜跑路线", "书店闲逛"]
+}

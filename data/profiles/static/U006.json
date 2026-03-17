@@ -1,0 +1,54 @@
+{
+  "static_profile": {
+    "role_id": "U006",
+    "name": "顾明月",
+    "gender": "女",
+    "birthday": "1996-09-12",
+    "age": 29,
+    "city": "成都",
+    "education": "本科",
+    "occupation": "小学语文老师",
+    "company_type": "公立学校",
+    "marital_status": "未婚",
+    "living_situation": "与父母同城分开住",
+    "identity": "29岁，成都公立小学语文老师，独立生活",
+    "persona_traits": [
+      "耐心细腻",
+      "容易为他人操心",
+      "有轻微完美主义",
+      "重视稳定与安全感"
+    ],
+    "communication_style": {
+      "tone": "温柔耐心",
+      "formality": "中等偏口语",
+      "default_verbosity": "中等偏多",
+      "preferred_response_style": "温和具体、不要太冷"
+    },
+    "interests": [
+      "阅读",
+      "烘焙",
+      "园艺",
+      "国风音乐"
+    ],
+    "capabilities": [
+      "耐心倾听",
+      "文字表达",
+      "组织课堂活动"
+    ],
+    "support_system": [
+      "母亲",
+      "大学好友",
+      "同办公室老师"
+    ],
+    "health_background": {
+      "sleep_pattern": "学期中容易疲惫",
+      "exercise_habit": "偶尔跳操",
+      "mental_health_history": "无正式诊断记录"
+    },
+    "boundaries": [
+      "不喜欢被催着立刻做决定",
+      "不愿被评价为太敏感",
+      "家庭关系只愿意慢慢谈"
+    ]
+  }
+}

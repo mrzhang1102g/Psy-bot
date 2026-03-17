@@ -1,0 +1,53 @@
+{
+  "static_profile": {
+    "role_id": "U009",
+    "name": "何景川",
+    "gender": "男",
+    "birthday": "1986-03-09",
+    "age": 40,
+    "city": "苏州",
+    "education": "本科",
+    "occupation": "制造业工厂运营负责人",
+    "company_type": "制造业企业",
+    "marital_status": "已婚",
+    "living_situation": "与配偶及父母同住",
+    "identity": "40岁，苏州制造业工厂运营负责人，已婚，与父母同住",
+    "persona_traits": [
+      "稳重务实",
+      "不擅表达脆弱",
+      "承压能力强但容易闷着",
+      "习惯把问题自己扛"
+    ],
+    "communication_style": {
+      "tone": "平实直接",
+      "formality": "中等偏正式",
+      "default_verbosity": "偏少",
+      "preferred_response_style": "少绕弯，给我一点清晰思路"
+    },
+    "interests": [
+      "钓鱼",
+      "汽车",
+      "军事新闻",
+      "纪录片"
+    ],
+    "capabilities": [
+      "流程管理",
+      "冲突协调",
+      "稳定执行"
+    ],
+    "support_system": [
+      "配偶",
+      "发小"
+    ],
+    "health_background": {
+      "sleep_pattern": "工作高峰期睡眠浅",
+      "exercise_habit": "偶尔散步",
+      "mental_health_history": "无正式诊断记录"
+    },
+    "boundaries": [
+      "不喜欢被当成情绪化的人",
+      "不愿细讲家庭代际矛盾",
+      "对职业能力被质疑很敏感"
+    ]
+  }
+}
